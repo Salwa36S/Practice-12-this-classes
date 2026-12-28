@@ -11,7 +11,7 @@
 // [x] Learn classes
 // [ ] Do homework
 
-import { th } from "motion/react-m";
+
 
 interface Todo {
   id: number;

@@ -11,7 +11,6 @@
 // Keyboard x 2 = 80
 // 120
 
-import { label } from "motion/react-client";
 
 const product = {
   title: "Keyboard",
