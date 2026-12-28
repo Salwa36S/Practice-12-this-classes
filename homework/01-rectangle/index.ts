@@ -21,7 +21,7 @@ class Rectangle{
         return 2*(this.height+this.width)
     }
     isSquare(){
-        if(this.width == this.height){
+        if(this.width === this.height){
             return true
         }
         return false

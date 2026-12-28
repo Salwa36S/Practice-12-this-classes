@@ -24,7 +24,7 @@ class Wallet {
 
   // returns false and changes nothing when there is not enough money
   withdraw(amount: number): boolean {
-    if(amount < this.balance){
+    if(amount <= this.balance){
      this.balance = this.balance - amount
      return true
     }else
